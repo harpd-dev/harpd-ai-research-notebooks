@@ -6,9 +6,9 @@
 
 ## Data timestamp
 
-- Dataset `generatedAt`: `2026-12-12T02:34:30.038Z`
-- Dataset `lastUpdated`: `2026-12-12T02:34:31.425Z`
-- Snapshot date used for this report: `2026-12-12`
+- Dataset `generatedAt`: `2026-12-13T01:17:08.006Z`
+- Dataset `lastUpdated`: `2026-12-13T01:17:09.886Z`
+- Snapshot date used for this report: `2026-12-13`
 
 The snapshot date is taken from the dataset itself, not from the clock at
 render time. Re-running the generator against an unchanged snapshot
@@ -16,7 +16,7 @@ reproduces this file byte for byte.
 
 ## Sample size
 
-- Records analysed: **1,193**
+- Records analysed: **1,210**
 
 ## Methodology
 
@@ -33,60 +33,60 @@ reproduces this file byte for byte.
 
 | category     | categoryName   |   productCount |   sharePct |
 |:-------------|:---------------|---------------:|-----------:|
-| other        | Other          |            233 |      19.53 |
-| ai-media     | AI Media       |            188 |      15.76 |
-| developer    | Developer      |            128 |      10.73 |
-| agents       | Agents         |             68 |       5.7  |
-| marketing    | Marketing      |             58 |       4.86 |
-| productivity | Productivity   |             58 |       4.86 |
-| audio        | Audio          |             57 |       4.78 |
-| seo          | SEO            |             48 |       4.02 |
-| design       | Design         |             45 |       3.77 |
-| games        | Games          |             41 |       3.44 |
-| education    | Education      |             38 |       3.19 |
-| business     | Business       |             34 |       2.85 |
-| health       | Health         |             25 |       2.1  |
-| writing      | Writing        |             25 |       2.1  |
-| hiring       | Hiring         |             23 |       1.93 |
+| other        | Other          |            235 |      19.42 |
+| ai-media     | AI Media       |            196 |      16.2  |
+| developer    | Developer      |            129 |      10.66 |
+| agents       | Agents         |             68 |       5.62 |
+| productivity | Productivity   |             59 |       4.88 |
+| audio        | Audio          |             58 |       4.79 |
+| marketing    | Marketing      |             58 |       4.79 |
+| seo          | SEO            |             48 |       3.97 |
+| design       | Design         |             47 |       3.88 |
+| games        | Games          |             43 |       3.55 |
+| education    | Education      |             38 |       3.14 |
+| business     | Business       |             34 |       2.81 |
+| health       | Health         |             25 |       2.07 |
+| writing      | Writing        |             25 |       2.07 |
+| hiring       | Hiring         |             23 |       1.9  |
 
 ### Category board state
 
 | state        |   categories |   products |
 |:-------------|-------------:|-----------:|
-| LISTED_NO_RP |           27 |       1005 |
-| ACTIVE       |            1 |        188 |
+| LISTED_NO_RP |           27 |       1014 |
+| ACTIVE       |            1 |        196 |
 
 ### Largest category boards
 
 | slug         | name         |   productCount |   rankedProductCount |   totalRankPoints | state        | topRankOpen   |
 |:-------------|:-------------|---------------:|---------------------:|------------------:|:-------------|:--------------|
-| other        | Other        |            233 |                    0 |                 0 | LISTED_NO_RP | True          |
-| ai-media     | AI Media     |            188 |                    1 |               368 | ACTIVE       | False         |
-| developer    | Developer    |            128 |                    0 |                 0 | LISTED_NO_RP | True          |
+| other        | Other        |            235 |                    0 |                 0 | LISTED_NO_RP | True          |
+| ai-media     | AI Media     |            196 |                    1 |               368 | ACTIVE       | False         |
+| developer    | Developer    |            129 |                    0 |                 0 | LISTED_NO_RP | True          |
 | agents       | Agents       |             68 |                    0 |                 0 | LISTED_NO_RP | True          |
+| productivity | Productivity |             59 |                    0 |                 0 | LISTED_NO_RP | True          |
+| audio        | Audio        |             58 |                    0 |                 0 | LISTED_NO_RP | True          |
 | marketing    | Marketing    |             58 |                    0 |                 0 | LISTED_NO_RP | True          |
-| productivity | Productivity |             58 |                    0 |                 0 | LISTED_NO_RP | True          |
-| audio        | Audio        |             57 |                    0 |                 0 | LISTED_NO_RP | True          |
 | seo          | SEO          |             48 |                    0 |                 0 | LISTED_NO_RP | True          |
-| design       | Design       |             45 |                    0 |                 0 | LISTED_NO_RP | True          |
-| games        | Games        |             41 |                    0 |                 0 | LISTED_NO_RP | True          |
+| design       | Design       |             47 |                    0 |                 0 | LISTED_NO_RP | True          |
+| games        | Games        |             43 |                    0 |                 0 | LISTED_NO_RP | True          |
 | education    | Education    |             38 |                    0 |                 0 | LISTED_NO_RP | True          |
 | business     | Business     |             34 |                    0 |                 0 | LISTED_NO_RP | True          |
 
 ## Findings
 
-- The catalog contains 1,193 products across 28 categories.
-- The largest category by listing count is 'Other' with 233 products (19.53% of the catalog).
-- Only 1 of 1,193 products (0.0838%) carry any Rank Points at all; 1,192 carry zero.
+- The catalog contains 1,210 products across 28 categories.
+- The largest category by listing count is 'Other' with 235 products (19.42% of the catalog).
+- Only 1 of 1,210 products (0.0826%) carry any Rank Points at all; 1,209 carry zero.
 - Total Rank Points across the whole catalog is 368, and 2 distinct point values exist.
-- Category board states: LISTED_NO_RP = 27 categories / 1,005 products; ACTIVE = 1 categories / 188 products.
+- Category board states: LISTED_NO_RP = 27 categories / 1,014 products; ACTIVE = 1 categories / 196 products.
 - Because placement coverage is near zero, this report deliberately does not compute a placement distribution, a placement leaderboard, or any concentration statistic beyond the raw counts shown above — the data cannot support them.
 
 ## Notes
 
-- Manifest declares version `2026.12` with `updatedAt` 2026-12-12T02:34:31.425Z.
+- Manifest declares version `2026.12` with `updatedAt` 2026-12-13T01:17:09.886Z.
 - Manifest lists 11 published datasets.
-- The market index file independently reports 1,193 products across 28 categories, consistent with the catalog count.
+- The market index file independently reports 1,210 products across 28 categories, consistent with the catalog count.
 
 ## Limitations
 
@@ -144,7 +144,7 @@ If you use this report, cite the underlying datasets:
 
 ### APA
 
-Harpd. (2026). *Harpd AI Datasets — Products & Category Boards*. https://harpd.com/data/ (Accessed: 2026-12-12)
+Harpd. (2026). *Harpd AI Datasets — Products & Category Boards*. https://harpd.com/data/ (Accessed: 2026-12-13)
 
 ### Licence
 
