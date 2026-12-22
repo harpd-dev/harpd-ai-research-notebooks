@@ -6,9 +6,9 @@
 
 ## Data timestamp
 
-- Dataset `generatedAt`: `2026-12-20T15:17:43.143Z`
-- Dataset `lastUpdated`: `2026-12-20T15:17:44.542Z`
-- Snapshot date used for this report: `2026-12-20`
+- Dataset `generatedAt`: `2026-12-21T19:10:29.798Z`
+- Dataset `lastUpdated`: `2026-12-21T19:10:31.832Z`
+- Snapshot date used for this report: `2026-12-21`
 
 The snapshot date is taken from the dataset itself, not from the clock at
 render time. Re-running the generator against an unchanged snapshot
@@ -16,7 +16,7 @@ reproduces this file byte for byte.
 
 ## Sample size
 
-- Records analysed: **1,443**
+- Records analysed: **1,455**
 
 ## Methodology
 
@@ -32,9 +32,9 @@ reproduces this file byte for byte.
 
 | board   |   records |   distinctProducts |   productsWithPlacement |   totalRankPoints |   categoriesRepresented |
 |:--------|----------:|-------------------:|------------------------:|------------------:|------------------------:|
-| overall |      1443 |               1443 |                       1 |               368 |                      28 |
-| monthly |      1443 |               1443 |                       1 |               368 |                      28 |
-| weekly  |      1443 |               1443 |                       1 |               368 |                      28 |
+| overall |      1455 |               1455 |                       1 |               368 |                      28 |
+| monthly |      1455 |               1455 |                       1 |               368 |                      28 |
+| weekly  |      1455 |               1455 |                       1 |               368 |                      28 |
 
 ### Products carrying placement (promotional placement ordering)
 
@@ -44,8 +44,8 @@ reproduces this file byte for byte.
 
 ## Findings
 
-- All three boards (overall, monthly, weekly) are views over the same catalog of 1,443 products, so board size is identical across them.
-- 1 of 1,443 products (0.0693%) hold any Rank Points.
+- All three boards (overall, monthly, weekly) are views over the same catalog of 1,455 products, so board size is identical across them.
+- 1 of 1,455 products (0.0687%) hold any Rank Points.
 - Total Rank Points on the overall board: 368.
 - The single product carrying placement points is 'imgkit' with 368 Rank Points.
 - Because placement coverage is effectively zero, no meaningful concentration curve, Gini coefficient or top-N share can be computed. This report states that rather than producing a statistic that would imply a distribution where none exists.
@@ -110,7 +110,7 @@ If you use this report, cite the underlying datasets:
 
 ### APA
 
-Harpd. (2026). *Harpd AI Datasets — Rankings*. https://harpd.com/rank/ (Accessed: 2026-12-20)
+Harpd. (2026). *Harpd AI Datasets — Rankings*. https://harpd.com/rank/ (Accessed: 2026-12-21)
 
 ### Licence
 
